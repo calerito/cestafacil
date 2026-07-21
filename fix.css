@@ -1,0 +1,69 @@
+/* Mantiene visible la etiqueta "Cuando tú quieras" en todos los tamaños. */
+.card-time {
+  right: 22px;
+  min-width: 172px;
+}
+
+.card-time b {
+  white-space: nowrap;
+}
+
+@media (max-width: 780px) {
+  .card-time {
+    right: 10px;
+    min-width: 165px;
+  }
+}
+
+.loading-screen {
+  position: fixed;
+  z-index: 100;
+  inset: 0;
+  display: grid;
+  place-content: center;
+  justify-items: center;
+  gap: 20px;
+  background: #15372e;
+  color: #d9f36a;
+  transition: opacity 0.35s ease, visibility 0.35s ease;
+}
+
+.loading-screen.is-hidden {
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+}
+
+.loading-screen strong {
+  font: 700 36px Fraunces, serif;
+  letter-spacing: -1.8px;
+}
+
+.loading-logo { position: relative; width: 78px; height: 96px; }
+
+.loading-bag {
+  position: absolute;
+  bottom: 0;
+  width: 78px;
+  height: 70px;
+  display: grid;
+  place-items: center;
+  border-radius: 7px 7px 16px 16px;
+  background: #ff7e52;
+  color: #fff;
+  box-shadow: 0 12px 22px rgba(0, 0, 0, 0.2);
+}
+
+.loading-bag span { font: italic 700 43px Fraunces, serif; }
+
+.loading-handle {
+  position: absolute;
+  z-index: 1;
+  top: 0;
+  left: 18px;
+  width: 42px;
+  height: 40px;
+  border: 7px solid #ff7e52;
+  border-bottom: 0;
+  border-radius: 42px 42px 0 0;
+}

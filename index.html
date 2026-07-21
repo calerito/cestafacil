@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="CestaFácil conecta compras locales con repartidores autónomos de tu zona." />
+    <title>CestaFácil — Tu compra, en casa</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Fraunces:opsz,wght@9..144,600;9..144,700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="stylesheet" href="fix.css" />
+  </head>
+  <body>
+    <div id="loading-screen" class="loading-screen" aria-label="Cargando CestaFácil">
+      <div class="loading-logo">
+        <div class="loading-handle"></div>
+        <div class="loading-bag"><span>c</span></div>
+      </div>
+      <strong>cestafácil</strong>
+    </div>
+    <header class="nav container">
+      <a class="brand" href="#inicio" aria-label="CestaFácil, inicio"><span class="brand-mark">c</span> cestafácil</a>
+      <nav aria-label="Navegación principal">
+        <a href="#como-funciona">Cómo funciona</a>
+        <a href="#repartidores">Para autónomos</a>
+      </nav>
+      <a class="button button-dark nav-cta" href="#repartidores">Únete como repartidor <span>→</span></a>
+    </header>
+
+    <main id="inicio">
+      <section class="hero container">
+        <div class="hero-copy">
+          <p class="eyebrow"><span></span> Compras de barrio, personas de tu zona</p>
+          <h1>Tu compra de siempre.<br /><em>Sin salir de casa.</em></h1>
+          <p class="hero-text">Dinos qué necesitas, dónde comprarlo y cuándo te viene bien. Una persona de tu municipio se encarga de llevártelo a casa.</p>
+          <div class="hero-actions">
+            <a class="button button-lime" href="#compra">Quiero hacer mi compra <span>→</span></a>
+            <a class="text-link" href="#como-funciona">Descubre cómo funciona <span>↓</span></a>
+          </div>
+          <div class="availability"><i></i> Próximamente en tu municipio</div>
+        </div>
+        <div class="hero-visual" aria-label="Bolsa de la compra ilustrada">
+          <div class="sun"></div>
+          <div class="blob blob-one"></div><div class="blob blob-two"></div>
+          <div class="bag"><div class="handle"></div><div class="bag-label">cestafácil</div></div>
+          <div class="food apple">●</div><div class="food lemon">●</div><div class="food leaf">✦</div>
+          <div class="float-card card-location"><span>⌖</span><div><b>Compra local</b><small>Tu súper de confianza</small></div></div>
+          <div class="float-card card-time"><span>◷</span><div><b>Cuando tú quieras</b><small>Elige tu franja</small></div></div>
+        </div>
+      </section>
+
+      <section class="ticker" aria-label="Valores de CestaFácil"><div>COMERCIO LOCAL <b>✦</b> TIEMPO PARA TI <b>✦</b> OPORTUNIDADES FLEXIBLES <b>✦</b> COMERCIO LOCAL <b>✦</b> TIEMPO PARA TI <b>✦</b></div></section>
+
+      <section id="como-funciona" class="how container">
+        <div class="section-heading"><p class="eyebrow"><span></span> Así de sencillo</p><h2>Haz la compra a<br />tu manera.</h2></div>
+        <div class="steps">
+          <article><span class="step-number">01</span><div class="step-icon list-icon">☷</div><h3>Prepara tu lista</h3><p>Añade lo que necesitas, igual que se lo dirías a alguien de confianza.</p></article>
+          <article><span class="step-number">02</span><div class="step-icon store-icon">⌂</div><h3>Elige tu súper</h3><p>Tu supermercado, mercado o tienda de barrio preferida.</p></article>
+          <article><span class="step-number">03</span><div class="step-icon bag-icon">♡</div><h3>Recíbela en casa</h3><p>Un repartidor de tu zona hace la compra y te la entrega cuando elijas.</p></article>
+        </div>
+      </section>
+
+      <section id="repartidores" class="partners">
+        <div class="container partner-grid">
+          <div class="partner-copy"><p class="eyebrow light"><span></span> Para autónomos</p><h2>Convierte tu tiempo libre<br />en ingresos extra.</h2><p>Únete a nuestra red de repartidores independientes. Haz compras cerca de ti cuando te venga bien y gana un dinero extra ayudando a tu barrio.</p><ul><li>Horarios 100% flexibles</li><li>Compras cerca de casa</li><li>Ingresos extra en tus ratos libres</li></ul><a class="button button-lime" href="#form-repartidor">Quiero ser repartidor <span>→</span></a></div>
+          <div class="partner-card"><div class="card-top"><span class="mini-brand">t</span><span>RED LOCAL</span></div><p>Tu próxima ruta</p><h3>Jueves, 18:30</h3><div class="route"><span class="route-dot start"></span><div><b>Mercadona Centro</b><small>Recogida · 18:30</small></div><i></i><span class="route-dot end"></span><div><b>Calle Mayor, 24</b><small>Entrega · 19:00</small></div></div><div class="earnings"><span>Tu estimación</span><b>12,50 €</b></div></div>
+        </div>
+      </section>
+
+      <section id="compra" class="signup container">
+        <div class="signup-intro"><p class="eyebrow"><span></span> Estamos llegando</p><h2>¿Aún no estamos<br />en tu zona?</h2><p>Déjanos tu municipio y te avisaremos en cuanto podamos llevarte la compra.</p></div>
+        <form id="shopper-form" class="form-card">
+          <h3>Avísame cuando lleguéis</h3><label>Tu nombre<input name="name" type="text" placeholder="¿Cómo te llamas?" required /></label><label>Correo electrónico<input name="email" type="email" placeholder="nombre@correo.es" required /></label><label>Municipio<input name="town" type="text" placeholder="¿Dónde vives?" required /></label><button class="button button-dark" type="submit">Quiero enterarme <span>→</span></button><p class="form-note">Sin spam. Solo buenas noticias y compras más fáciles.</p><p class="success" role="status"></p>
+        </form>
+      </section>
+
+      <section id="form-repartidor" class="courier-cta container"><div><p class="eyebrow"><span></span> La red empieza contigo</p><h2>¿Tienes un rato? Haz que cuente.</h2></div><form id="courier-form"><input name="courier-email" type="email" placeholder="Tu correo electrónico" required /><button class="button button-lime" type="submit">Me interesa <span>→</span></button><p class="success" role="status"></p></form></section>
+    </main>
+    <footer class="container"><a class="brand" href="#inicio"><span class="brand-mark">c</span> cestafácil</a><p>Compras más humanas, barrios más vivos.</p><span>© 2026 CestaFácil</span></footer>
+    <script src="script.js"></script>
+  </body>
+</html>

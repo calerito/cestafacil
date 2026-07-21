@@ -1,0 +1,7 @@
+{
+  "name": "cestafacil",
+  "private": true,
+  "scripts": {
+    "build": "node build.mjs"
+  }
+}
